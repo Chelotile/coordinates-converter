@@ -1,0 +1,12 @@
+spring:
+  application:
+   name: coordinatesConverter
+#  main:
+#    lazy-initialization: true
+  servlet:
+    multipart:
+      max-request-size: 30MB
+      max-file-size: 30MB
+      enabled: true
+server:
+  port: 8081
